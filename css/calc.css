@@ -1,0 +1,48 @@
+body {
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+    height: 100vh;
+    margin: 0;
+}
+
+.text-center { 
+    text-align: center; 
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; 
+} 
+.mx-auto { 
+    margin: auto; 
+} 
+.button { 
+    padding: 20px; 
+    margin: 0 3px; 
+    border: 2px solid black; 
+    border-radius: 9px; 
+    cursor: pointer; 
+    width: 66px; 
+    background-color: grey; 
+    color: white;
+    font-size: 22px;
+    font-weight: bold; 
+} 
+.flex { 
+    display: flex; 
+} 
+.flex-col { 
+    flex-direction: column; 
+} 
+.items-center { 
+    align-items: center; 
+} 
+.row { 
+    margin: 8px 0; 
+} 
+.row input { 
+    font-size: 22px;
+    font-weight: bold; 
+    margin: 0; 
+    padding: 10px 0px; 
+    border: 2px solid black; 
+    border-radius: 5px; 
+    width: 291px; 
+    background-color: grey; 
+    color: white; 
+}
